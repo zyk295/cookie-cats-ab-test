@@ -1,4 +1,4 @@
-# Cookie Cats A/B Test (guided practice)
+# Cookie Cats A/B Test 
 
 Should the mobile game Cookie Cats move its first gate from level 30 to level 40?
 
