@@ -1,0 +1,6 @@
+pandas
+duckdb
+scipy
+statsmodels
+matplotlib
+notebook
