@@ -1,6 +1,6 @@
 # Cookie Cats A/B Test (guided practice)
 
-A learning project: does moving the first gate in the mobile game Cookie Cats
+does moving the first gate in the mobile game Cookie Cats
 from level 30 to level 40 change player retention?
 
 This is a practice analysis of a widely used public dataset, not original research.
