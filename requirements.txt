@@ -1,6 +1,8 @@
-pandas
-duckdb
-scipy
-statsmodels
-matplotlib
-notebook
+# Analysis environment: Python 3.10
+numpy==1.26.4
+pandas==2.3.3
+duckdb>=1.1,<2
+scipy==1.15.3
+statsmodels==0.14.4
+matplotlib==3.8.2
+notebook>=7,<8
