@@ -8,9 +8,9 @@
 
 Explore the experiment results in Tableau, switch between Day 1 and Day 7 retention, and examine treatment effects with 95% confidence intervals.
 
-[**View Interactive Dashboard on Tableau Public →**](TABLEAU_LINK)
+[**View Interactive Dashboard on Tableau Public →**](https://public.tableau.com/app/profile/.17952337/viz/1_17985211434230/1#1)
 
-[![Cookie Cats A/B Test Dashboard](figures/tableau_dashboard.png)](TABLEAU_LINK)
+[![Cookie Cats A/B Test Dashboard](figures/tableau_dashboard.png)](https://public.tableau.com/app/profile/.17952337/viz/1_17985211434230/1#1)
 
 ## Would moving the gate improve retention?
 
