@@ -4,6 +4,14 @@
 
 [Read the analysis](analysis.ipynb) · [Review the SQL](sql/) · [Inspect the bootstrap](src/bootstrap.py)
 
+## Interactive Dashboard
+
+Explore the experiment results in Tableau, switch between Day 1 and Day 7 retention, and examine treatment effects with 95% confidence intervals.
+
+[**View Interactive Dashboard on Tableau Public →**](TABLEAU_LINK)
+
+[![Cookie Cats A/B Test Dashboard](figures/tableau_dashboard.png)](TABLEAU_LINK)
+
 ## Would moving the gate improve retention?
 
 The analysis compares players by their recorded assignment. Day 7 is the primary outcome for this retrospective analysis. The original experiment plan is unavailable. Retention measures return on the specified day. All differences use **Gate 40 minus Gate 30**.
